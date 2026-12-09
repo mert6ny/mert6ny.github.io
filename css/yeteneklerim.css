@@ -1,0 +1,336 @@
+/* GENEL AYARLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #0f172a !important;
+}
+
+
+
+.navbar {
+    background: rgba(8, 11, 20, .92);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, .07);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.navbar-brand span {
+    color: var(--primary);
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    margin: 0 10px;
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--secondary) !important;
+}
+
+.navbar-toggler {
+    border-color: #64748b;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* HEADER */
+.skills-header {
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+
+    background:
+        radial-gradient(circle at 50% 100%,
+            rgba(99, 102, 241, 0.20),
+            transparent 55%),
+        #0f172a !important;
+}
+
+.skills-header h1 {
+    font-size: clamp(38px, 6vw, 58px);
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: #f8fafc;
+}
+
+.skills-header h1 span {
+    color: #6366f1;
+}
+
+.skills-header p {
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+/* YETENEKLER ALANI */
+.skills-section {
+    padding: 65px 0 90px;
+    background-color: #0f172a !important;
+}
+
+/* KATEGORİLER */
+.skill-category {
+    margin-bottom: 75px;
+}
+
+.category-title {
+    margin-bottom: 30px;
+}
+
+.category-title h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #f8fafc;
+}
+
+.category-title h2 i {
+    color: #818cf8;
+    margin-right: 10px;
+}
+
+.category-title p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 0;
+    line-height: 1.8;
+}
+
+/* YETENEK KARTLARI */
+.skill-card {
+    background: #1e293b !important;
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 16px;
+    padding: 30px 22px;
+    height: 100%;
+    min-height: 205px;
+    transition: all .35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #6366f1, #a855f7);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: .35s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(129, 140, 248, 0.6);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.skill-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* İKONLAR */
+.skill-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(99, 102, 241, 0.13);
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: .3s;
+}
+
+.skill-icon i {
+    font-size: 28px;
+    color: #818cf8;
+}
+
+.skill-card:hover .skill-icon {
+    background: #6366f1;
+    transform: rotate(-5deg);
+}
+
+.skill-card:hover .skill-icon i {
+    color: #fff;
+}
+
+.skill-card h5 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #f8fafc;
+}
+
+.skill-card p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* İLETİŞİM */
+.contact-section {
+    padding: 80px 15px;
+    background-color: #1e293b !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: #f8fafc;
+}
+
+.contact-section h2 span {
+    color: #818cf8;
+}
+
+.contact-section p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 30px;
+    background: #6366f1;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.contact-btn i {
+    margin-right: 8px;
+}
+
+.contact-btn:hover {
+    background: #4f46e5;
+    color: #fff;
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+footer {
+    background-color: #0b1120 !important;
+    padding: 25px 0;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* SCROLL ANİMASYONU */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding-top: 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0 !important;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .skills-header {
+        min-height: 320px;
+    }
+
+    .skills-header p {
+        font-size: 14px;
+    }
+
+    .skills-section {
+        padding: 45px 0 60px;
+    }
+
+    .skill-category {
+        margin-bottom: 55px;
+    }
+
+    .category-title h2 {
+        font-size: 21px;
+    }
+
+    .skill-card {
+        padding: 22px 15px;
+        min-height: 200px;
+    }
+
+    .skill-card h5 {
+        font-size: 15px;
+    }
+
+    .skill-card p {
+        font-size: 12px;
+    }
+
+    .contact-section h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* NAVBAR HOVER EFEKTİ */
+
+.navbar .nav-link {
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #06b6d4 !important;
+}
+
+.navbar .nav-link::after {
+    display: none !important;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    width: 100%;
+}
