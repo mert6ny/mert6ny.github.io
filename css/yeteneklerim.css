@@ -51,34 +51,24 @@ html {
 
 
 /* HEADER */
-.skills-header {
-    min-height: 370px;
-    display: flex;
-    align-items: center;
+.about-header {
+    padding: 100px 0 60px;
     text-align: center;
-    padding-top: 100px;
-
-    background:
-        radial-gradient(circle at 50% 100%,
-            rgba(99, 102, 241, 0.20),
-            transparent 55%),
-        #0f172a !important;
+    background: radial-gradient(circle at top, #20234b, #080b14 65%);
 }
 
-.skills-header h1 {
-    font-size: clamp(38px, 6vw, 58px);
+.about-header h1 {
+    font-size: 48px;
     font-weight: 800;
-    margin-bottom: 15px;
-    color: #f8fafc;
 }
 
-.skills-header h1 span {
+.about-header h1 span {
     color: #6366f1;
 }
 
-.skills-header p {
+.about-header p {
     color: #94a3b8;
-    font-size: 16px;
+    margin-top: 15px;
 }
 
 /* YETENEKLER ALANI */
